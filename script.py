@@ -10,7 +10,7 @@ def effes(x, y, u, v, mu):
  return [fu, fv]
 
 batata = 0.00005250000
-mu=1/(1 - batata)
+mu=batata
 a0= -0.60739559520
 b0= -0.77749682650
 a1= 0.10833422340
